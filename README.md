@@ -1,7 +1,6 @@
-
 # 🎮 Console Tic Tac Toe (C++)
 
-A robust, fully functional, console-based Tic Tac Toe game written in modern C++. This project demonstrates fundamental software engineering principles including modular design, comprehensive input validation, state management, and clear user interface directly in the terminal.
+A robust, fully functional, console-based Tic Tac Toe game written in modern C++. This project demonstrates fundamental software engineering principles including modular design, comprehensive input validation, state management, and a clear user interface directly in the terminal.
 
 ## ✨ Features
 
@@ -15,13 +14,27 @@ A robust, fully functional, console-based Tic Tac Toe game written in modern C++
 To play the game on your local machine, follow these steps:
 
 1. **Clone the repository:**
+   ```bash
    git clone [https://github.com/Abdallah-Salah7/Tic-Tac-Toe.git](https://github.com/Abdallah-Salah7/Tic-Tac-Toe.git)
    cd Tic-Tac-Toe
+Compile the code:
+Make sure you have a C++ compiler installed (like g++).
 
-## 📸 Game Demos & Scenarios
+Bash
+g++ main.cpp -o tictactoe
+Run the game:
 
+Bash
+# On Linux/macOS:
+./tictactoe
+
+# On Windows:
+tictactoe.exe
+📸 Game Demos & Scenarios
 Here is a look at how the game handles different scenarios directly in the terminal:
 
+🟢 Initial Setup & Gameplay
+Plaintext
 Welcome to Tic Tac Toe!
 Player 1, choose your character (X or O): d
 Invalid choice! Please choose either X or O.
@@ -36,54 +49,15 @@ Player (X) turn: Enter position (1-9): 1
 |_X_|_2_|_3_|
 |_4_|_5_|_6_|
 |_7_|_8_|_9_|
-
-Player (O) turn: Enter position (1-9): 2
- ___ ___ ___
-|_X_|_O_|_3_|
-|_4_|_5_|_6_|
-|_7_|_8_|_9_|
-
-Player (X) turn: Enter position (1-9): 3
- ___ ___ ___
-|_X_|_O_|_X_|
-|_4_|_5_|_6_|
-|_7_|_8_|_9_|
-
-Player (O) turn: Enter position (1-9): 8
- ___ ___ ___
-|_X_|_O_|_X_|
-|_4_|_5_|_6_|
-|_7_|_O_|_9_|
-
-Player (X) turn: Enter position (1-9): 9
- ___ ___ ___
-|_X_|_O_|_X_|
-|_4_|_5_|_6_|
-|_7_|_O_|_X_|
-
-Player (O) turn: Enter position (1-9): 6
- ___ ___ ___
-|_X_|_O_|_X_|
-|_4_|_5_|_O_|
-|_7_|_O_|_X_|
-
-Player (X) turn: Enter position (1-9): 5
- ___ ___ ___
-|_X_|_O_|_X_|
-|_4_|_X_|_O_|
-|_7_|_O_|_X_|
-
-Player (X) wins!
-
- A Winning Scenario
+🏆 A Winning Scenario
 Plaintext
  ___ ___ ___
 |_X_|_O_|_X_|
 |_4_|_X_|_O_|
 |_7_|_8_|_X_|
 
-Player (X) wins!
- A Draw Scenario
+Player (X) wins! Congratulations!
+🤝 A Draw Scenario
 Plaintext
  ___ ___ ___
 |_X_|_O_|_X_|
@@ -91,7 +65,7 @@ Plaintext
 |_O_|_X_|_X_|
 
 It's a draw!
- Input Validation (Error Handling)
+🛡️ Input Validation (Error Handling)
 Plaintext
 Player (O) turn: Enter position (1-9): A
 Invalid input! Please enter a NUMBER between 1 and 9: 15
